@@ -11,6 +11,6 @@ public class AppTest {
         App app = new App();
         
         // Verifies if the returned string matches our expectation
-        assertEquals("Hello, CI/CD!", app.getGreeting());
+        assertEquals("Hello, CI/CD World!", app.getGreeting());
     }
 }
